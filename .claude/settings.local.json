@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jupyter nbconvert:*)",
+      "Bash(python3:*)",
+      "Bash(pip3 install:*)",
+      "Bash(/Users/mbp/Documents/Practice/t20-worldcup-prediction/venv/bin/pip install:*)",
+      "Bash(/Users/mbp/Documents/Practice/t20-worldcup-prediction/venv/bin/python:*)"
+    ]
+  }
+}

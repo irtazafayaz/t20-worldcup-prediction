@@ -1,0 +1,48 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*_executed.ipynb
+
+# Data
+data/raw/
+data/external/
+*.csv
+*.yaml
+!configs/*.yaml
+
+# Models
+models/saved_models/
+models/checkpoints/
+*.pkl
+*.h5
+*.pt
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/.packages
+flutter_app/build/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+
+# Environment
+.env
